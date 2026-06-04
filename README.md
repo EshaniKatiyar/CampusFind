@@ -1,4 +1,4 @@
-## CampusFind: Lost & Found Management System
+## CampusFind: Lost & Found Management System.
 
 An interactive web application designed to streamline the reporting and recovery of lost items through **spatial mapping** and **real-time data visualization**. Built using a Flask-Python backend and a Leaflet.js frontend, this project highlights efficient database management and interactive UI design.
 
